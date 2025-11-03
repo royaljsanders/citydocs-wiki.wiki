@@ -1,4 +1,4 @@
-Wiki CI/CD Updated Implementation Graph 1.0:
+Wiki CI/CD Updated Implementation Graph 0.9_pre: (to be released to 1.0 after battle-testing)
 ```mermaid
 sequenceDiagram
     participant User
@@ -49,7 +49,7 @@ sequenceDiagram
         Script-->>User: Error + check log file
     end
 ```
-Wiki CI/CD Initial Planned version:
+Wiki CI/CD Initial HLP version 0.1:
 ![Pasted image 20251102204613.png](wiki/wiki_images/Pasted%20image%2020251102204613.png)
 ```mermaid
 sequenceDiagram
